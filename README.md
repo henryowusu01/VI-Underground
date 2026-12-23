@@ -2,7 +2,8 @@
 
 A dark-mode desktop audio player and live spectrum visualizer built with **Python**, **Flet**, and **mutagen**. Designed with an obsidian, electric crimson, and neon cyan theme, VI Underground scans local audio libraries, filters tracks by vibe or search query, and animates a real-time equalizer with three switchable visualizer modes.
 
-![VI Underground Demo](assets/demo.gif)
+![VI Underground Demo](<img width="1916" height="862" alt="X" src="https://github.com/user-attachments/assets/08106522-1b6c-4d24-b216-3f3ec2ba6948" />
+)
 *(Tip: Replace `assets/demo.gif` with a quick screenshot or screen recording captured with `Win + Shift + S` on Windows 11.)*
 
 ---
